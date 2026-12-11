@@ -13,7 +13,7 @@ AI services sit between untrusted inputs and sensitive data, so my lab secures t
 * **Next-generation cryptography.** The post-quantum transition now has deadlines (NIST deprecates RSA and ECC after 2030; Korea targets 2035), but adoption is uneven: hybrid post-quantum key exchange already covers most browser traffic, while servers, certificates, embedded devices and certified modules lag behind. We close those gaps with efficient, side-channel-hardened PQC and FHE implementations, accelerators and validated modules (e.g., KCMVP) to bring the quantum-safe transition forward.
 * **AI for security.** We also turn AI on security itself: AI agents that discover vulnerabilities, and red-teaming of AI-driven software engineering, finding and exploiting the flaws that automated code generation and agentic development pipelines introduce.
 
-Alongside research, I advise and co-develop with a number of companies and research institutes on these topics. My long-term goal is to make secure and privacy-preserving computation as conventional as everyday computing. See my <a href="https://rallykevin.github.io/assets/files/kvnamcv.pdf">CV</a> and <a href="https://rallykevin.github.io/publications/">publications</a>, and feel free to contact me if you are interested in collaboration or in joining the lab.
+Alongside research, I advise and co-develop with a number of companies and research institutes on these topics. My long-term goal is to make secure and privacy-preserving computation as conventional as everyday computing. You can find most of the info. in my <a href="https://rallykevin.github.io/assets/files/kvnamcv.pdf">Curriculum Vitae (CV)</a>, if you prefer accessing via PDF.
 
 {% include_relative _includes/news.md %}
 
