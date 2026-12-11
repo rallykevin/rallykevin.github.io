@@ -13,51 +13,27 @@ AI services sit between untrusted inputs and sensitive data, so my lab secures t
 
 My research vision is to <strong>design efficient Security and Privacy Enhancing Computing Systems</strong>. While PETs have achieved significant theoretical and mathematical progress, they are still far from widespread deployment due to their computational complexity. I draw inspiration from the history of Artificial Intelligence: envisioned since the 1970s, AI only became practically deployable with 21st-century hardware and software innovations such as GPUs, distributed systems, and large-scale frameworks. I believe PETs can follow a similar path, becoming practical through retrofitted HW/SW innovations. Ultimately, my goal is to make secure and privacy-preserving computation as conventional and accessible as everyday computing.
 
-Alongside research, I advise and co-develop with a number of companies and research institutes on these topics.
+You can find most of the information below on my <a href="https://rallykevin.github.io/assets/files/kvnamcv.pdf">Curriculum Vitae (CV)</a>, if you prefer accessing via PDF.
 
-You can find most of the information below on my <a href="https://rallykevin.github.io/assets/files/kvnamcv.pdf">Curriculum Vitae(CV)</a>, if you prefer accessing via PDF.
+### At a Glance
+* <strong>2026 – present:</strong> Assistant Professor, Department of Computer Engineering, Kyung Hee University, and PI of <a href="https://spicslab.github.io">SPICS Lab</a>.
+* <strong>2020 – 2026:</strong> Ph.D. in Electrical and Computer Engineering, Seoul National University (<a href="http://sor.snu.ac.kr/">SORLab</a>, advisor: <a href="http://sor.snu.ac.kr/document/professors">Yunheung Paek</a>). Dissertation: <em>Optimizations for Fast and Precise Privacy-Preserving Machine Learning as a Service over Encrypted Data</em>.
+* <strong>2014 – 2020:</strong> B.S. in Electrical and Computer Engineering, Seoul National University.
+* <strong>2017 – 2019:</strong> Mandatory military service, Republic of Korea Air Force.
 
-### Education
-* Seoul National University, BS in Electrical and Computer Engineering (Mar. 2014-Feb. 2020). I left for my military service between 2017-2019.
-* Seoul National University, MS/Ph.D combined in Electrical and Computer Engineering (Mar. 2020-Feb. 2026). Advised by Yunheung Paek.
+### Honors & Awards
+* Excellence Paper Award, Annual Conference of KIPS (ACK 2024)
+* Award for Excellence in Teaching Assistant, Seoul National University (2024)
+* NIPA Director Award, Annual Symposium of KIPS (ASK 2023)
+* <strong>Undang Academic Award</strong> (Best Graduate Student Paper Award), KIPS (2021)
+* Best Paper Award, Annual Symposium of KIPS (ASK 2021)
+* Scholarships: BK21+ Scholarship by the Ministry of Education of Korea (2020 – 2021, 2023 – 2026); Seoul National University graduate student scholarship (2022 – 2024)
 
-### Skills
-* <strong>Languages:</strong> I am fluent in Korean, English, and French. I spent my youth in Sevres and Paris, France, and hold a diplomat of DELF B2.
-* <strong>Programming Languages:</strong> I mainly use C/C++, Python, HDL verilog, and JAVA. I have been working with Rust for some time.
-* <strong>Tools/Frameworks:</strong> Vitis, Vivado, Xcellium, Synopsys DC, Tensorflow, Pytorch, Docker, Git, Linux
+### Join the Lab
+SPICS Lab is looking for graduate students (M.S., Ph.D., and combined), undergraduate interns, and participants in our company and research-institute internship programs. You do not need a security background to start: internships are tailored to where you are, from a first taste of research to joining ongoing graduate-level projects. Please read the lab's <a href="https://spicslab.github.io/contact/">contact page</a> first, then email me with your CV and a short note on what you would like to work on. Current openings and internship topics are posted on the <a href="https://spicslab.github.io">lab website</a>.
 
-### Research Experience
-Some projects (with fundings, PI : my advisor, Yunheung Paek) that I have worked on are :
-* <strong>Privacy-Preserving Neural Network Inference System</strong> funded by NRF, South Korea (Oct. 2023-present). I am the project leader, designing the overall framework and the FHE transpiler.
-* <strong>Secure FHE Key Management System</strong> funded by CryptoLab (Mar. 2023-Apr. 2024). I was the TEE software engineer.
-* <strong>Neural Network to FHE Transpiler</strong> funded by ETRI (Oct. 2023-Nov. 2024). I was the FHE transpiler engineer devising FHE dialects and translation rules.
-* <strong>PEC Platform Development</strong> funded by the National Intelligence Service of South Korea (Mar. 2022-Nov. 2022). I designed the methodology to weave multiple privacy-preserving techniques together and a methodology that suggests the appropriate privacy-preserving technique for each sub-routines of a given (unencrypted) program.
-* <strong>FPGA Accelerator for FHE</strong> funded by the National Intelligence Service of South Korea (Mar. 2021-Nov. 2021). I was the <strong>sole participant</strong>, covering from algorithm analysis to system integration.
-* <strong>Designing HW/SW-based Computing Base for Secure Boxes</strong> funded by IITP, South Korea (Sep. 2021-present). I implemented HW/SW-based isolated VMs with TEEs and HE.
-* <strong>Designing PQC Accelerators</strong> funded by Samsung Electronics, South Korea (Sep. 2020 - Sep. 2024). Integrated and optimized the HW modules.
-* <strong>FPGA-based Trusted Execution Environments</strong> funded by NRF, South Korea (Mar. 2020-July. 2022). I implemented TEE isolation systems on FPGAs.
+### Collaboration
+I work closely with companies and research institutes on the topics above, from technical advising and joint development to evaluation and planning committees, and I serve on program committees and working groups of academic societies. If your organization is facing a problem in AI security, data privacy, or the post-quantum migration, I am happy to talk.
 
-### Honors and Awards
-* Excellence Paper Award from ACK 2024 in May. 2024
-* Award for Excellence in TA from Seoul National University in Jan. 2024
-* NIPA Director Award from ASK 2023 in Jun. 2023
-* <strong>Undang Academic Award</strong> from KIPS, Best Graduate Student Paper Award in Dec. 2021
-
-I also was granted for scholarships
-* <strong>BK21+ Scholarship</strong> by the Ministry of Education of Korea (Mar. 2020-present)
-* <strong>SNU graduate student schoparship</strong> by Seoul National University (Mar. 2022-Feb. 2024)
-
-### Miscellaneous (rather gibberish)
-I used to play baseball a lot as a short-stop position during my undergraduate years. I really wanted to be a pitcher but seems that my elbow is not strong enough even for a university division. I also liked to develop gadgets that I suddenly got interested in such as electric wheel for bicycles. I began having hands-on works on computer security during my military service.
-
-I like watching Formula 1. Great fan of Red Bull Racing. Sometimes I also watch WEC races as white noise during coding.
-
-<!--
-<center>
-<img 
-  src="~@source/../../assets/img/lohen.png"
-  width="50%"
-  height="50%"
-/>
-</center>
--->
+### Beyond Research
+I grew up in Sèvres and Paris, so I speak French (DELF B2) alongside Korean and English. I played a lot of baseball as a shortstop during my undergraduate years and really wanted to be a pitcher, but my elbow had other plans. I like building gadgets I suddenly get interested in, such as an electric wheel for a bicycle, and I got my first hands-on experience with computer security during my military service. I watch Formula 1 as a Red Bull Racing fan, and sometimes leave WEC races on as white noise while coding.
