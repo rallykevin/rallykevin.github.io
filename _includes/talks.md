@@ -2,6 +2,7 @@
 
 <h4 style="margin:0 10px 0;">Privacy Preserving Techniques for AI Systems</h4>
 <ul style="margin:0 0 5px;">
+  <li> 울산과학기술원 (UNIST) 컴퓨터공학과 대학원 세미나, October 2026</li>
   <li> 한국컴퓨터통신연구회 (OSIA) 워크샵, September 2026</li>
   <li> 정보과학회 WDSC워크샵, August 2026</li>
 </ul>
