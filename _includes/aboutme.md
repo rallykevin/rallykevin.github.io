@@ -1,18 +1,25 @@
 ## About Me
 
-  I am an Assistant Professor in the Department of Computer Engineering at Kyung Hee University (KHU). Before joining KHU, I was a student at Seoul National University (SNU), where I received my Bachelor of Engineering and Ph.D. Degree in Electrical and Computer Engineering. I was advised by professor <a href="http://sor.snu.ac.kr/document/professors">Yunheung Paek</a>, who is leading <a href="http://sor.snu.ac.kr/">SORLab</a> in SNU.
+I am an Assistant Professor in the Department of Computer Engineering at Kyung Hee University (KHU), where I lead the <a href="https://spicslab.github.io">Secure and Private Intelligence Computing Systems Lab (SPICS Lab)</a>. I received my B.S. and Ph.D. in Electrical and Computer Engineering from Seoul National University (SNU), advised by <a href="http://sor.snu.ac.kr/document/professors">Yunheung Paek</a> of <a href="http://sor.snu.ac.kr/">SORLab</a>. I served my mandatory military service in the ROK Air Force, where I first got hands-on with computer security.
 
-I served my mandatory military service at the ROK Air Force. My research trajectory began with hardware security topics, including monitoring mechanisms and Trusted Execution Environments (TEE), and has since expanded to privacy-enhancing technologies (PETs). In particular, my most recent works focused on on enabling efficient and accurate Machine Learning as a Service over Fully Homomorphic Encryption (FHE).
+My research began with hardware security, including monitoring mechanisms and Trusted Execution Environments (TEEs), expanded to privacy-enhancing technologies (PETs) such as efficient machine learning over fully homomorphic encryption (FHE), and now centers on securing AI systems themselves.
 
-  My research vision is to <strong>design efficient Security and Privacy Enhancing Computing Systems</strong>. While PETs have achieved significant theoretical and mathematical progress, they are still far from widespread deployment due to their computational complexity. I draw inspiration from the history of Artificial Intelligence: envisioned since the 1970s, AI only became practically deployable with 21st-century hardware and software innovations such as GPUs, distributed systems, and large-scale frameworks. I believe PETs can follow a similar path, becoming practical through retrofitted HW/SW innovations, which is the central goal of my research.
+AI services sit between untrusted inputs and sensitive data, so my lab secures them in both directions: keeping attacks out of AI systems and keeping data from leaking out of them. Our research spans four threads:
 
-  To this end, I pursue what I call non-mathematical approaches--hardware acceleration, compiler optimization, and algorithm–system co-design--to mitigate the performance bottlenecks of PETs, including Homomorphic Encryption, Secure Multi-Party Computation, and TEEs. Ultimately, my goal is to make privacy-preserving computation as conventional and accessible as everyday computing.
+* **Secure AI systems (main focus).** Agentic AI is only as safe as the harness around it. We defend against jailbreaks, prompt injection, RAG poisoning and unsafe tool use (e.g., via MCP) with prompt sanitization, AI data-loss prevention (AI-DLP), evasion-resistant guardrails and isolated AI workloads, and extend this to AI data-center security: asset monitoring, anomaly detection and resilience under attack.
+* **Privacy-preserving AI.** Privacy-Enhancing Technologies (PETs) such as FHE, MPC, ZKP, differential privacy and TEEs let LLM, RAG and on-device AI services compute on data they never see in the clear. We make them practical through hardware acceleration, compiler support and algorithm–system co-design.
+* **Next-generation cryptography.** The post-quantum transition now has deadlines (NIST deprecates RSA and ECC after 2030; Korea targets 2035), but adoption is uneven: hybrid post-quantum key exchange already covers most browser traffic, while servers, certificates, embedded devices and certified modules lag behind. We close those gaps with efficient, side-channel-hardened PQC and FHE implementations, accelerators and validated modules (e.g., KCMVP) to bring the quantum-safe transition forward.
+* **AI for security.** We also turn AI on security itself: AI agents that discover vulnerabilities, and red-teaming of AI-driven software engineering, finding and exploiting the flaws that automated code generation and agentic development pipelines introduce.
+
+My research vision is to <strong>design efficient Security and Privacy Enhancing Computing Systems</strong>. While PETs have achieved significant theoretical and mathematical progress, they are still far from widespread deployment due to their computational complexity. I draw inspiration from the history of Artificial Intelligence: envisioned since the 1970s, AI only became practically deployable with 21st-century hardware and software innovations such as GPUs, distributed systems, and large-scale frameworks. I believe PETs can follow a similar path, becoming practical through retrofitted HW/SW innovations. Ultimately, my goal is to make secure and privacy-preserving computation as conventional and accessible as everyday computing.
+
+Alongside research, I advise and co-develop with a number of companies and research institutes on these topics.
 
 You can find most of the information below on my <a href="https://rallykevin.github.io/assets/files/kvnamcv.pdf">Curriculum Vitae(CV)</a>, if you prefer accessing via PDF.
 
 ### Education
 * Seoul National University, BS in Electrical and Computer Engineering (Mar. 2014-Feb. 2020). I left for my military service between 2017-2019.
-* Seoul National University, MS/Ph.D combined in Electrical and Computer Engineering (Mar. 2020-present). I am currently a Ph.D candidate.
+* Seoul National University, MS/Ph.D combined in Electrical and Computer Engineering (Mar. 2020-Feb. 2026). Advised by Yunheung Paek.
 
 ### Skills
 * <strong>Languages:</strong> I am fluent in Korean, English, and French. I spent my youth in Sevres and Paris, France, and hold a diplomat of DELF B2.
