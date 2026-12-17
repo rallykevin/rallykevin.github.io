@@ -8,8 +8,8 @@ I am an Assistant Professor in the Department of Computer Engineering at Kyung H
 
 AI services sit between untrusted inputs and sensitive data, so my lab secures them in both directions: keeping attacks out of AI systems and keeping data from leaking out of them.
 
-* **Secure AI systems.** Guardrails, prompt sanitization and AI-DLP against jailbreaks, prompt injection, RAG poisoning and unsafe tool use, plus AI data-center security and resilience.
-* **Privacy-preserving AI.** PETs such as FHE, MPC, ZKP, differential privacy and TEEs for LLM, RAG and on-device AI, made practical through hardware acceleration and algorithm–system co-design.
+* **Secure AI systems.** We study how trusted execution environments (TEEs) protect prompt sanitizers in AI data loss prevention (AI-DLP) gateways. Our work also covers guardrails against jailbreaks, prompt injection, poisoned retrieval results and unsafe tool use, as well as AI data-center resilience.
+* **Privacy-preserving AI.** TEEs isolate sensitive inputs and model weights during inference. Fully homomorphic encryption (FHE) lets a server compute on encrypted inputs. We also study multiparty computation, zero-knowledge proofs and differential privacy, designing hardware and algorithms for private inference and retrieval in the cloud and on devices.
 * **Next-generation cryptography.** Efficient, side-channel-hardened PQC and FHE implementations, accelerators and validated modules to speed up the post-quantum transition.
 * **AI for security.** AI agents that find vulnerabilities and red-team AI-driven software engineering.
 

@@ -7,7 +7,7 @@ email: kvnam (at) khu.ac.kr
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
 keywords: kevin nam, nam kevin, kvnam, kevinnam
-description: Kevin Nam is an Assistant Professor at Kyung Hee University in South Korea, leading the Secure and Private Intelligence Computing Systems Lab (SPICS Lab). His research covers secure AI systems (agent guardrails, prompt sanitization, AI data-loss prevention, AI data-center security), privacy-preserving AI with privacy-enhancing technologies such as FHE and TEEs, and next-generation cryptography including post-quantum cryptography.
+description: Kevin Nam is an Assistant Professor at Kyung Hee University in South Korea and leads SPICS Lab. His research covers secure AI systems, including trusted execution environments (TEEs) for prompt sanitization, AI data loss prevention, agent guardrails and AI data-center security. He also studies privacy-preserving AI with TEEs and fully homomorphic encryption (FHE), and next-generation cryptography including post-quantum cryptography.
 canonical: https://minimal-light-theme.yliu.me/
 
 # Links 
